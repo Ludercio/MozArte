@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moz Arte - Estendal Retrátil Profissional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .sticky-footer { position: fixed; bottom: 0; width: 100%; max-width: 448px; z-index: 100; }
+        .glass-effect { background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(10px); }
+        @keyframes pulse-green { 0% { transform: scale(1); } 50% { transform: scale(1.03); } 100% { transform: scale(1); } }
+        .animate-buy { animation: pulse-green 2s infinite; }
+    </style>
+</head>
+<body class="bg-gray-100 flex justify-center min-h-screen">
+
+    <main class="w-full max-w-md bg-white shadow-xl min-h-screen pb-32">
+        
+        <div class="bg-slate-900 text-white text-[10px] py-2 px-4 flex justify-between items-center font-bold uppercase tracking-tighter">
+            <span><i class="fa-solid fa-lock mr-1 text-emerald-400"></i> Compra 100% Segura</span>
+            <span><i class="fa-solid fa-truck mr-1 text-amber-400"></i> Maputo e Matola</span>
+        </div>
+
+        <header class="p-4 text-center">
+            <img src="assets/img/logo_moz_arte.jpeg" alt="Moz Arte Logo" class="h-20 mx-auto mb-2 rounded-lg shadow-sm">
+            <div class="flex justify-center gap-1 text-amber-400 text-sm mb-2">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <span class="text-gray-500 text-xs ml-1">(128 avaliações)</span>
+            </div>
+            <h1 class="text-xl font-extrabold text-slate-800 leading-tight uppercase">Estendal Retrátil de Alta Resistência - Moz Arte</h1>
+        </header>
+
+        <section class="px-4">
+            <div class="rounded-2xl overflow-hidden shadow-lg border border-gray-200">
+                <img src="assets/img/estendal_instalado.jpeg" id="main-image" class="w-full h-72 object-cover" alt="Estendal Instalado">
+            </div>
+            <div class="flex gap-2 mt-3 overflow-x-auto pb-2" id="thumbnail-container"></div>
+        </section>
+
+        <section class="p-6 bg-slate-50 mt-4 border-y border-gray-100">
+            <div class="flex flex-col items-center">
+                <span class="text-gray-400 line-through text-sm tracking-widest uppercase">De 6.500 MT</span>
+                <div class="flex items-baseline gap-1">
+                    <span class="text-4xl font-black text-slate-900 leading-none">4.500</span>
+                    <span class="text-xl font-bold text-emerald-600 uppercase">MT</span>
+                </div>
+                <div class="mt-2 bg-emerald-100 text-emerald-700 text-[10px] font-black px-3 py-1 rounded-full uppercase">
+                    Economiza 2.000 MT hoje
+                </div>
+            </div>
+        </section>
+
+        <section class="p-6 space-y-8">
+            <div>
+                <h2 class="text-lg font-bold text-slate-800 border-l-4 border-amber-400 pl-3 mb-4">DESCRIÇÃO DO PRODUTO</h2>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    O <strong>Estendal Retrátil Moz Arte</strong> é a solução definitiva para quem vive em Maputo e Matola e sofre com a falta de espaço. Diferente dos varais comuns, a nossa estrutura é feita para durar décadas, suportando cobertores pesados e grandes quantidades de roupa sem vergar.
+                </p>
+            </div>
+
+            <div class="rounded-xl overflow-hidden shadow-md bg-black aspect-video relative">
+                <video controls class="w-full h-full">
+                    <source src="assets/video/video_dobrando.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeos.
+                </video>
+            </div>
+
+            <div class="bg-slate-900 rounded-2xl p-5 text-white shadow-xl">
+                <h3 class="text-center font-bold text-amber-400 mb-4 tracking-widest text-sm uppercase">Moz Arte vs Varal Comum</h3>
+                <div class="grid grid-cols-2 gap-4 text-[11px]">
+                    <div class="space-y-2 border-r border-slate-700 pr-2">
+                        <p class="text-emerald-400 font-bold uppercase underline">Moz Arte</p>
+                        <p>✅ Suporta 70kg</p>
+                        <p>✅ Cabos de aço (Não enferruja)</p>
+                        <p>✅ Retrátil (Ganha espaço)</p>
+                        <p>✅ Instalação Profissional</p>
+                    </div>
+                    <div class="space-y-2 pl-2 opacity-60">
+                        <p class="text-red-400 font-bold uppercase underline">Tradicional</p>
+                        <p>❌ Enverga com 10kg</p>
+                        <p>❌ Arame que mancha roupa</p>
+                        <p>❌ Fixos e estáticos</p>
+                        <p>❌ Instalação amadora</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-lg font-bold text-slate-800 border-l-4 border-amber-400 pl-3 mb-4">QUALIDADE DO MATERIAL</h2>
+                <div class="grid grid-cols-2 gap-2">
+                    <img src="assets/img/material_cabo.jpeg" class="rounded-lg h-32 w-full object-cover shadow-sm" alt="Cabos de Aço">
+                    <img src="assets/img/material_cabo.jpeg" class="rounded-lg h-32 w-full object-cover shadow-sm" alt="Parafusos">
+                </div>
+                <p class="text-xs text-gray-500 mt-2 italic text-center">Usamos cabos de aço revestidos e parafusos de expansão industrial.</p>
+            </div>
+
+            <div>
+                <h2 class="text-lg font-bold text-slate-800 border-l-4 border-amber-400 pl-3 mb-4">PROFISSIONAIS NO LOCAL</h2>
+                <div class="space-y-2">
+                    <img src="assets/img/equipe_instalando.jpeg" class="rounded-xl w-full shadow-md" alt="Instalação">
+                    <img src="assets/img/equipe_tecnico.jpeg" class="rounded-xl w-full shadow-md" alt="Técnico">
+                </div>
+            </div>
+        </section>
+
+        <footer class="p-6 bg-gray-50 text-center space-y-4">
+            <div class="text-slate-400 text-xs uppercase font-bold tracking-widest">Atendimento Maputo e Matola</div>
+            <div class="flex justify-center items-center gap-4 text-gray-400 text-xl opacity-50">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-solid fa-money-bill-transfer"></i>
+                <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+        </footer>
+
+        <div class="sticky-footer glass-effect p-4 border-t border-slate-700">
+            <button id="main-cta" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-black py-4 rounded-xl shadow-2xl transition-all flex flex-col items-center justify-center leading-none animate-buy">
+                <span class="text-lg uppercase tracking-tighter">Encomendar - Pagar ao Receber</span>
+                <span class="text-[10px] opacity-80 mt-1 font-normal uppercase">Clique para abrir o WhatsApp</span>
+            </button>
+        </div>
+
+    </main>
+
+    <script src="assets/js/model.js"></script>
+    <script src="assets/js/controller.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
