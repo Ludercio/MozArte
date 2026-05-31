@@ -1,6 +1,6 @@
 const MozArteModel = {
     settings: {
-        whatsapp: "258877701029",
+        whatsapp: "258848549945",
         price: "4.500 MT",
         message: "Olá Moz Arte! Vi a vossa página e quero agendar a instalação do Estendal Retrátil Profissional de 4.500 MT em minha casa."
     },
